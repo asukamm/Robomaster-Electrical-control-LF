@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 205" role="img" aria-labelledby="title description">
+  <title id="title">UART 8-N-1: consecutive O and K frames</title>
+  <desc id="description">Idle at 1. O data bits 11110010 and K data bits 11010010, both sent least significant bit first between a low start bit and a high stop bit.</desc>
+  <rect x="1" y="1" width="988" height="203" rx="10" fill="#f4f8fb" stroke="#c5d4e1"/>
+  <g font-family="monospace" text-anchor="middle" fill="#223a4e">
+    <text x="276" y="34" font-size="18">O (0x4F)</text>
+    <text x="696" y="34" font-size="18">K (0x4B)</text>
+    <text x="45" y="71" font-size="12">Idle</text>
+    <text x="927" y="71" font-size="12">Idle</text>
+    <text y="71" font-size="14"><tspan x="87">S</tspan><tspan x="129">D0</tspan><tspan x="171">D1</tspan><tspan x="213">D2</tspan><tspan x="255">D3</tspan><tspan x="297">D4</tspan><tspan x="339">D5</tspan><tspan x="381">D6</tspan><tspan x="423">D7</tspan><tspan x="465">P</tspan><tspan x="507">S</tspan><tspan x="549">D0</tspan><tspan x="591">D1</tspan><tspan x="633">D2</tspan><tspan x="675">D3</tspan><tspan x="717">D4</tspan><tspan x="759">D5</tspan><tspan x="801">D6</tspan><tspan x="843">D7</tspan><tspan x="885">P</tspan></text>
+    <text x="16" y="101" font-size="14">1</text>
+    <text x="16" y="144" font-size="14">0</text>
+    <text x="496" y="182" font-size="14">S = start (0)   P = stop (1)   Each cell = 1 bit   Time →</text>
+  </g>
+  <path d="M66 80v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77m42-77v77" stroke="#a5b8c8" stroke-dasharray="3 4" fill="none"/>
+  <path d="M24 96H66V139H108V96H276V139H360V96H402V139H444V96H486V139H528V96H612V139H654V96H696V139H780V96H822V139H864V96H948" stroke="#107a81" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
